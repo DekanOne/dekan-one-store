@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#090a0b">
+    <meta name="description" content="Garrafa Dekan One. Be number one.">
+    <title>Garrafa Dekan One — Be number one</title>
+    <link rel="icon" type="image/png" href="../assets/dekan-one-logo.png">
+    <link rel="preload" as="image" href="../assets/dekan-one-bottle.jpeg" fetchpriority="high">
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="../product.css">
+    <script src="../product-config.js" defer></script>
+    <script src="../cart-store.js" defer></script>
+    <script src="../product.js" defer></script>
+  </head>
+  <body>
+    <div class="announcement">DEKAN ONE <span>·</span> BE NUMBER ONE</div>
+    <header class="site-header">
+      <a class="brand" href="../index.html" aria-label="Dekan One — início"><img class="brand-logo" src="../assets/dekan-one-logo.png" alt="Logótipo oficial Dekan One D1"></a>
+      <nav class="main-nav" aria-label="Navegação principal">
+        <a href="../index.html#garrafa">A garrafa</a><a href="../index.html#marca">A marca</a>
+      </nav>
+      <a class="cart-button" href="../index.html?cart=1#garrafa" aria-label="Abrir carrinho">
+        <span class="cart-label">Carrinho</span><span class="cart-icon" aria-hidden="true">↗</span><span class="cart-count" id="cart-count">0</span>
+      </a>
+    </header>
+    <nav class="mobile-nav" aria-label="Navegação rápida">
+    <a href="../index.html#garrafa">A garrafa</a><a href="../index.html#marca">A marca</a><a href="../index.html#ajuda">Ajuda</a>
+    </nav>
+    <main class="product-page">
+      <nav class="breadcrumbs" aria-label="Localização"><a href="../index.html">INÍCIO</a><span>/</span><span aria-current="page">GARRAFA DEKAN ONE</span></nav>
+      <section class="product-detail-grid">
+        <div class="product-gallery">
+          <figure class="product-image-stage" data-view="full">
+            <img id="product-gallery-image" src="../assets/dekan-one-bottle.jpeg" alt="Garrafa preta Dekan One com o logótipo D1 branco" width="580" height="1043" fetchpriority="high" decoding="async">
+            <figcaption id="gallery-caption">DEKAN ONE · VISTA COMPLETA</figcaption>
+          </figure>
+          <div class="gallery-controls" role="group" aria-label="Vistas da fotografia do produto">
+            <button type="button" class="gallery-view active" data-view="full" aria-pressed="true" aria-label="Mostrar fotografia completa">01 <span>VISTA COMPLETA</span></button>
+            <button type="button" class="gallery-view" data-view="detail" aria-pressed="false" aria-label="Ampliar o logótipo na fotografia">02 <span>PORMENOR D1</span></button>
+          </div>
+        </div>
+        <div class="product-detail-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> DEKAN ONE · DROP 01</p>
+          <h1>A GARRAFA<br><span>DEKAN ONE</span></h1>
+          <p class="product-kicker">BE NUMBER ONE</p>
+          <p class="product-description" id="product-description"></p>
+          <hr class="product-divider">
+          <p class="product-price" id="product-price" aria-live="polite"></p>
+          <form class="product-purchase" id="product-purchase">
+            <label class="quantity-field" for="quantity">QUANTIDADE<input id="quantity" name="quantity" type="number" min="1" max="99" value="1" inputmode="numeric" required></label>
+            <button class="button button-orange purchase-button" type="submit" data-add="Garrafa Dekan One" data-price="">ADICIONAR AO CARRINHO <span aria-hidden="true">↗</span></button>
+          </form>
+          <p class="purchase-note">Preço e envio apresentados antes da finalização. Pagamentos ainda não disponíveis.</p>
+          <ul class="product-benefits"><li>Produto: garrafa preta com logótipo D1 branco</li><li>Detalhes adicionais e condições de envio: a confirmar</li></ul>
+          <a class="product-help-link" href="../index.html#ajuda">PERGUNTAS, ENVIO E CONTACTO <span aria-hidden="true">↗</span></a>
+          <a class="product-back-link" href="../index.html#garrafa"><span aria-hidden="true">←</span> VOLTAR À LOJA</a>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer product-footer">
+      <a class="brand footer-brand" href="../index.html" aria-label="Dekan One — início"><img class="brand-logo" src="../assets/dekan-one-logo.png" alt="Logótipo oficial Dekan One D1"></a>
+      <p>BE NUMBER ONE.</p><span class="copyright">© 2026 DEKAN ONE</span>
+    </footer>
+    <div class="product-toast" id="product-toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
